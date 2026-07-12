@@ -2,6 +2,7 @@ name: Sync to Hugging Face Hub
 on:
   push:
     branches: [main, master]
+  workflow_dispatch: # <-- This forces a manual play button to appear
 jobs:
   sync:
     runs-on: ubuntu-latest
